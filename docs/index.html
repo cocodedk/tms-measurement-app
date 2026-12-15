@@ -12,14 +12,14 @@
     <meta name="author" content="Babak Bandpey" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://tms.cocode.dk/" />
-    <link rel="alternate" hreflang="en" href="https://tms.cocode.dk/?lang=en" />
-    <link rel="alternate" hreflang="fa" href="https://tms.cocode.dk/?lang=fa" />
-    <link rel="alternate" hreflang="ar" href="https://tms.cocode.dk/?lang=ar" />
-    <link rel="alternate" hreflang="zh-Hant" href="https://tms.cocode.dk/?lang=zh-TW" />
-    <link rel="alternate" hreflang="fr" href="https://tms.cocode.dk/?lang=fr" />
-    <link rel="alternate" hreflang="es" href="https://tms.cocode.dk/?lang=es" />
-    <link rel="alternate" hreflang="de" href="https://tms.cocode.dk/?lang=de" />
-    <link rel="alternate" hreflang="ja" href="https://tms.cocode.dk/?lang=ja" />
+    <link rel="alternate" hreflang="en" href="https://tms.cocode.dk/" />
+    <link rel="alternate" hreflang="fa" href="https://tms.cocode.dk/fa/" />
+    <link rel="alternate" hreflang="ar" href="https://tms.cocode.dk/ar/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://tms.cocode.dk/zh-TW/" />
+    <link rel="alternate" hreflang="fr" href="https://tms.cocode.dk/fr/" />
+    <link rel="alternate" hreflang="es" href="https://tms.cocode.dk/es/" />
+    <link rel="alternate" hreflang="de" href="https://tms.cocode.dk/de/" />
+    <link rel="alternate" hreflang="ja" href="https://tms.cocode.dk/ja/" />
     <link rel="alternate" hreflang="x-default" href="https://tms.cocode.dk/" />
     <meta property="og:title" content="TMS Measurement App | Beam F3 Calculator" />
     <meta
@@ -46,7 +46,7 @@
       content="https://tms.cocode.dk/images/beamf3-eeg-map.jpg"
     />
     <meta name="twitter:image:alt" content="EEG 10-20 reference map" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <style>
       @import url("https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+TC:wght@400;600&family=Playfair+Display:wght@600;700&family=Sora:wght@400;600&display=swap");
       :root {
@@ -484,21 +484,21 @@
   </head>
   <body>
     <!-- The cocode.dk family frame. Without JavaScript its children show instead: a way home
-         and the language links (this page's own client-side i18n keeps working -- these are
-         real navigations to ?lang=xx, which the page's script already reads on load). The old
+         and the language links (real navigations to /xx/, one static page per language that
+         scripts/build-lang-pages.mjs renders at deploy time; / is English). The old
          in-page language <select> is dropped: it can't stay in sync with the frame's own
          switcher (the frame renders once, from <html lang> at load; the old control changed
          that attribute live without reloading), so the frame is now the one way to switch. -->
     <cocode-head project="TMS Measurement" accent="#e66a2c" on-accent="#ffffff">
       <a href="https://cocode.dk">cocode.dk</a>
-      <a href="?lang=en" hreflang="en">EN</a>
-      <a href="?lang=fa" hreflang="fa">FA</a>
-      <a href="?lang=ar" hreflang="ar">AR</a>
-      <a href="?lang=zh-TW" hreflang="zh-Hant">ZH</a>
-      <a href="?lang=fr" hreflang="fr">FR</a>
-      <a href="?lang=es" hreflang="es">ES</a>
-      <a href="?lang=de" hreflang="de">DE</a>
-      <a href="?lang=ja" hreflang="ja">JA</a>
+      <a href="/" hreflang="en">EN</a>
+      <a href="/fa/" hreflang="fa">FA</a>
+      <a href="/ar/" hreflang="ar">AR</a>
+      <a href="/zh-TW/" hreflang="zh-Hant">ZH</a>
+      <a href="/fr/" hreflang="fr">FR</a>
+      <a href="/es/" hreflang="es">ES</a>
+      <a href="/de/" hreflang="de">DE</a>
+      <a href="/ja/" hreflang="ja">JA</a>
     </cocode-head>
     <header class="site-nav">
       <!-- cocode-apps:nav:start -->
@@ -590,7 +590,7 @@
               <span data-i18n="step1_title">X distance from midline</span>
             </div>
             <img
-              src="images/beamf3-step-1.jpg"
+              src="/images/beamf3-step-1.jpg"
               alt="X distance marked from the midline across the forehead"
               data-i18n="step1_alt"
               data-i18n-attr="alt"
@@ -603,7 +603,7 @@
               <span data-i18n="step2_title">Y distance along the midline</span>
             </div>
             <img
-              src="images/beamf3-step-2.jpg"
+              src="/images/beamf3-step-2.jpg"
               alt="Y distance marked along the midline on top of the head"
               data-i18n="step2_alt"
               data-i18n-attr="alt"
@@ -616,7 +616,7 @@
               <span data-i18n="step3_title">Z distance toward the ear</span>
             </div>
             <img
-              src="images/beamf3-step-3.jpg"
+              src="/images/beamf3-step-3.jpg"
               alt="Z distance marked from the vertex toward the ear"
               data-i18n="step3_alt"
               data-i18n-attr="alt"
@@ -656,7 +656,7 @@
             </p>
           </div>
           <img
-            src="images/beamf3-eeg-map.jpg"
+            src="/images/beamf3-eeg-map.jpg"
             alt="EEG 10-20 reference map"
             data-i18n="map_alt"
             data-i18n-attr="alt"
@@ -1401,16 +1401,15 @@
         updateOutputs();
       };
 
-      const storedLang = localStorage.getItem("tms-language");
+      // The address decides the language: / is English, /xx/ is a page rendered in that
+      // language at deploy time (scripts/build-lang-pages.mjs), which sets <html lang>.
+      // An old ?lang=xx link (bookmarks, README) goes to that language's own address.
       const urlLang = new URLSearchParams(window.location.search).get("lang");
-      // An explicit ?lang= (from the cocode.dk frame's own language links, or a bookmark)
-      // always wins and is remembered, the same way the removed <select> used to remember
-      // a manual choice -- otherwise picking "EN" would silently reopen in a stored or
-      // browser language instead.
       if (urlLang) {
-        localStorage.setItem("tms-language", normalizeLang(urlLang));
+        const target = normalizeLang(urlLang);
+        window.location.replace((target === "en" ? "/" : `/${target}/`) + window.location.hash);
       }
-      setLanguage(urlLang || storedLang || navigator.language);
+      setLanguage(document.documentElement.lang);
 
       beamForm.addEventListener("input", updateOutputs);
       beamForm.addEventListener("submit", (event) => {

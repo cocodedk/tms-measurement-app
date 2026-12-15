@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tms.cocode.dk/</loc></url>
+  <url><loc>https://tms.cocode.dk/fa/</loc></url>
+  <url><loc>https://tms.cocode.dk/ar/</loc></url>
+  <url><loc>https://tms.cocode.dk/zh-TW/</loc></url>
+  <url><loc>https://tms.cocode.dk/fr/</loc></url>
+  <url><loc>https://tms.cocode.dk/es/</loc></url>
+  <url><loc>https://tms.cocode.dk/de/</loc></url>
+  <url><loc>https://tms.cocode.dk/ja/</loc></url>
   <url><loc>https://tms.cocode.dk/privacy/</loc></url>
 </urlset>
