@@ -18,3 +18,12 @@ local.properties
 keystore/
 keystore.properties
 *.jks
+
+# Per-language pages, rendered at deploy time by scripts/build-lang-pages.mjs
+/docs/fa/
+/docs/ar/
+/docs/zh-TW/
+/docs/fr/
+/docs/es/
+/docs/de/
+/docs/ja/

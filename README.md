@@ -13,13 +13,13 @@ Open-source, offline, privacy-first Android app for Beam F3 targeting in transcr
 ## Website
 
 - [English](https://tms.cocode.dk/)
-- [فارسی](https://tms.cocode.dk/?lang=fa)
-- [العربية](https://tms.cocode.dk/?lang=ar)
-- [繁體中文](https://tms.cocode.dk/?lang=zh-TW)
-- [Français](https://tms.cocode.dk/?lang=fr)
-- [Español](https://tms.cocode.dk/?lang=es)
-- [Deutsch](https://tms.cocode.dk/?lang=de)
-- [日本語](https://tms.cocode.dk/?lang=ja)
+- [فارسی](https://tms.cocode.dk/fa/)
+- [العربية](https://tms.cocode.dk/ar/)
+- [繁體中文](https://tms.cocode.dk/zh-TW/)
+- [Français](https://tms.cocode.dk/fr/)
+- [Español](https://tms.cocode.dk/es/)
+- [Deutsch](https://tms.cocode.dk/de/)
+- [日本語](https://tms.cocode.dk/ja/)
 
 ## Features
 
